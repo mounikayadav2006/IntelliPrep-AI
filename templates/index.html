@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>IntelliPrep AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<h1>IntelliPrep AI</h1>
+<p>
+Practice interviews with AI and get instant feedback.
+</p>
+
+<h3>AI Powered Interview Simulator</h3>
+
+<div class="container">
+
+<label>Select Domain</label>
+
+<select id="domain">
+
+<option>Java</option>
+
+<option>Python</option>
+
+<option>DSA</option>
+
+<option>AI</option>
+
+<option>Web Development</option>
+
+</select>
+
+<br><br>
+
+<label>Difficulty</label>
+
+<select id="difficulty">
+
+<option>Easy</option>
+
+<option>Medium</option>
+
+<option>Hard</option>
+
+</select>
+
+<br><br>
+
+<button onclick="generateQuestion()">
+
+Generate Interview Question
+
+</button>
+
+<div id="question">
+Click "Generate Interview Question"
+</div>
+
+<textarea
+id="answer"
+rows="6"
+cols="60"
+placeholder="Type your answer here">
+</textarea>
+
+<br><br>
+
+<button onclick="submitAnswer()">
+    Submit Answer
+</button>
+
+<h3>AI Feedback</h3>
+
+<div id="feedback">
+
+<h3>AI Feedback</h3>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
